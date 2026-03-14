@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="12-dom-rock.css">
+  </head>
+  <body>
+   
+    <div class="container">
+
+    <h3>Rock Paper Game</h3>
+
+     <div>
+    <button
+      onclick="
+          playgame('rock');
+          console.log(score());"
+          class="btn-img"
+    >
+      <img src="./images/rock-emoji.png" alt="rock-emoji" class="image-emojie">
+    </button>
+
+
+    <button
+      onclick="   
+          playgame('paper');
+          console.log(score());"
+          class="btn-img"
+    >
+      <img src="./images/paper-emoji.png" alt="paper-emoji" class="image-emojie">
+    </button>
+
+
+    <button
+      onclick="
+              playgame('scissor');
+              console.log(score());"
+              class="btn-img"
+    >
+      <img src="./images/scissor-emoji.png" alt="scissors-emoji" class="image-emojie">
+    </button>
+
+     </div>
+
+    <p class="js-result result"></p>
+    <p class="js-moves result"></p>
+    
+    <p class="js-scoreDisplay result"></p>
+
+    <button onclick="
+    scoreBoard.Wins=0,
+    scoreBoard.Losses=0,
+    scoreBoard.Tie=0
+    console.log(scoreBoard);
+    updateScoreElement();
+    " class="btn-reset"
+    >Reset</button>
+
+    <button class="auto-play" onclick="
+     autoplaygame()
+    ">Auto Play</button>
+
+    </div>
+
+    <script src="12-dom-rock.js"></script>
+  </body>
+</html>
